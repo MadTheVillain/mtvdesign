@@ -35,7 +35,7 @@ export type FerrumProps = {
 };
 
 const STATS: FerrumStat[] = [
-  { value: "200+", label: "teams shipping on quantlab" },
+  { value: "24", label: "example teams in this demo" },
   { value: "14B", label: "jobs processed monthly" },
   { value: "18", label: "regions with sub-40ms edge" },
   { value: "99.99%", label: "uptime across every region" },
@@ -164,14 +164,14 @@ export default function Ferrum({
   eyebrow = "quantlab platform · production-ready",
   titleLine1 = "Infrastructure without",
   titleLine2 = "the surprises.",
-  trustText = "Shipped by engineering teams at 200+ startups",
+  trustText = "Example teams use it in this demo",
   introLabel = "Our mission",
-  intro = "quantlab is the infrastructure layer startups shouldn't have to think about: queues, caches, jobs and observability that ship durable, secure and predictable from your first deploy.",
+  intro = "This demo shows an infrastructure product for startups, the layer teams should not have to think about: queues, caches, jobs and observability that ship durable, secure and predictable from your first deploy.",
   sub = "One platform. All the plumbing. Focus on your product and we'll handle the on-call.",
   primaryLabel = "Start building",
   secondaryLabel = "Read the docs",
   missionLabel = "Engineering first",
-  mission = "We build the layer between your code and the cloud. From queues to caches to observability, quantlab ships production-grade infrastructure through a single config file, so your team spends its time on features, not on 2am pages.",
+  mission = "This sample page describes a layer between your code and the cloud. From queues to caches to observability, it ships production-grade infrastructure through a single config file, so your team spends its time on features, not on 2am pages.",
   stats = STATS,
   height = "100vh",
   onNavClick, onGetAccess, onPrimary, onSecondary,

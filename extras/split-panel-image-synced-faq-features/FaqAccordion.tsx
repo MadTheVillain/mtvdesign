@@ -124,14 +124,14 @@ const CSS = `
   border-radius: var(--ql-r-4, 20px); background: var(--ql-surface-1, #faf9f6); color: var(--ql-text, #111110);
   box-shadow: var(--ql-ring, 0 0 0 1px rgba(17,17,16,.09)); font-family: var(--ql-font, Inter, -apple-system, "Segoe UI", sans-serif); -webkit-font-smoothing: antialiased; }
 .spfaq-left { padding: 56px 64px; display: flex; flex-direction: column; min-width: 0; overflow: auto; }
-.spfaq-eyebrow { font-family: var(--ql-font-mono, ui-monospace, Menlo, monospace); font-size: var(--ql-t-12, .75rem); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: auto; padding-bottom: 24px; }
+.spfaq-eyebrow { font-family: ui-monospace, Menlo, monospace; font-size: var(--ql-t-12, .75rem); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: auto; padding-bottom: 24px; }
 .spfaq-item { border-bottom: 1px solid var(--ql-hairline-strong, rgba(17,17,16,.22)); }
 .spfaq-row { width: 100%; min-height: 64px; display: grid; grid-template-columns: 40px 1fr 22px; column-gap: 24px; align-items: center; padding: 12px 0;
   opacity: .45; transition: opacity calc(var(--ql-m-move, 400ms) * .875) cubic-bezier(.22,1,.36,1); }
 .spfaq-item.open .spfaq-row { opacity: 1; }
 .spfaq-item:not(.open) .spfaq-row:hover { opacity: .75; }
 .spfaq-row:focus-visible { outline: 2px solid var(--ql-focus, #2a4bd7); outline-offset: 2px; opacity: 1; }
-.spfaq-num { font-family: var(--ql-font-mono, ui-monospace, Menlo, monospace); font-size: var(--ql-t-12, .75rem); font-weight: 700; line-height: 1; }
+.spfaq-num { font-family: ui-monospace, Menlo, monospace; font-size: var(--ql-t-12, .75rem); font-weight: 700; line-height: 1; }
 .spfaq-q { font-size: var(--ql-t-18, 1.125rem); letter-spacing: -.01em; line-height: 1.25; }
 .spfaq-icon { position: relative; width: 14px; height: 14px; justify-self: end; }
 .spfaq-v, .spfaq-hz { position: absolute; background: currentColor; transition: transform calc(var(--ql-m-move, 400ms) * .875) cubic-bezier(.22,1,.36,1); }

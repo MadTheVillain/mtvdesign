@@ -31,6 +31,8 @@ A full player with a queue, scrubbing and volume.
 | speedBlur, edgeBlur | true | Visual effects |
 | swipeDistance | 70 | Px to change song |
 | backdrop | false | Paint the page color behind the card |
+| defaultPlaying, defaultOpen, defaultLyrics | true, false, false | Starting state when uncontrolled |
+| lyricsLabel, hideLabel, playLabel, pauseLabel | text | Button labels |
 | onTrackChange, onPlayChange, onOpenChange, onLyricsChange, onSwipe, onTimeUpdate | none | Callbacks |
 
 Without `src` the clock is simulated (one tick per second, paused while the tab is hidden). Plain string lyrics run every `lyricEvery` (6) seconds from `lyricStart` (4).

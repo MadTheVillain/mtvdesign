@@ -1,7 +1,7 @@
 "use client"
 // Adapted from Cue (cuedesign.space), MIT, (c) 2026 Cue
 /**
- * Dev workspace: a 5-view single page app (Copilot chat with a reasoning block, Repositories, Pipelines,
+ * Dev workspace: a 5-view single page app (assistant chat with a reasoning block, Repositories, Pipelines,
  * Build History, Documentation). Zero external deps, scoped `aidw-*` classes, colors from --ql-* tokens.
  *
  * The component fills its parent (width and height 100%), so give the parent a height.
@@ -64,7 +64,7 @@ const WORKFLOWS: Array<{ title: string; desc: string; prompt: string; icon: Reac
     title: 'Generate Unit Tests',
     desc: 'Automatically write comprehensive test suites for your components.',
     prompt:
-      'Generate a comprehensive unit test suite using Jest and React Testing Library for the main navigation component.',
+      'Generate a comprehensive unit test suite using a standard test runner for the main navigation component.',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
         <circle cx="11" cy="11" r="8" />
@@ -111,7 +111,7 @@ const processedData = rawData.reduce((acc, item) =&gt; {
   }
   if (/test|jest/.test(p)) {
     return `
-      <p>Sure, here is a comprehensive test suite for the component using <code>Jest</code> and <code>React Testing Library</code>.</p>
+      <p>Sure, here is a comprehensive test suite for the component using a standard <code>test runner</code>.</p>
       <pre><code>import { render, screen, fireEvent } from '@testing-library/react';
 import Navigation from './Navigation';
 
@@ -227,7 +227,7 @@ export default function DevAgentWorkspace({
   const navRoot: Array<{ id: ViewId; label: string; icon: React.ReactNode }> = [
     {
       id: 'view-copilot',
-      label: 'Code Copilot',
+      label: 'Code Assistant',
       icon: (
         <svg viewBox="0 0 24 24">
           <rect x="3" y="3" width="7" height="7" />
@@ -846,7 +846,7 @@ const CSS = `.aidw-scope {
   --border-dashed: var(--ql-hairline-strong, rgba(17,17,16,.22));
   --hover-bg: var(--ql-surface-3, #e5e3dc);
   --active-nav-bg: var(--ql-surface-3, #e5e3dc);
-  --mono: var(--ql-font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   position: relative;
   width: 100%;
   height: 100%;

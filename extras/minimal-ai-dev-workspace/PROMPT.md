@@ -4,7 +4,7 @@ File: `extras/minimal-ai-dev-workspace/DevAgentWorkspace.tsx`. React + TypeScrip
 
 ## What it is
 A quiet app shell with a 260px sidebar and five views, switched without routing:
-1. Code Copilot (default): welcome screen, four dashed context pills (toggle on and off), three recommended workflow cards, and a chat box.
+1. Code Assistant (default): welcome screen, four dashed context pills (toggle on and off), three recommended workflow cards, and a chat box.
 2. Repositories: search field, "New Repository" button, grid of repo cards with a language dot.
 3. Pipelines: three rows with a status icon (running spins, success, failed), branch, hash, message and duration.
 4. Build History: table with success and failed badges.

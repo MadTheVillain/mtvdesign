@@ -630,7 +630,7 @@ export default function PhantomGallery({
       tabIndex={0} role="application" aria-label="Gallery. Arrow keys move, Enter opens the middle tile, Escape closes.">
       <style>{CSS}</style>
       <div className="pg-stage" ref={stageRef}>
-        <div className="pg-grid" ref={gridRef}></div>
+        <div className="phg-grid" ref={gridRef}></div>
       </div>
       <div className="pg-veil" ref={veilRef}></div>
       <div className="pg-vignette"></div>
@@ -668,7 +668,7 @@ const CSS = `
 .pg:focus-visible { outline: 2px solid var(--ql-focus, #2a4bd7); outline-offset: -4px; }
 .pg-stage { position: absolute; inset: 0; z-index: 1; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; perspective: 1000px; transform-style: preserve-3d; }
 .pg-stage.dragging { cursor: grabbing; }
-.pg-grid { position: absolute; width: 100%; height: 100%; transform-style: preserve-3d; }
+.phg-grid { position: absolute; width: 100%; height: 100%; transform-style: preserve-3d; }
 .pg-cell { position: absolute; background-color: transparent; border-radius: var(--ql-r-3, 16px); cursor: pointer; transition: background-color var(--ql-m-move, 400ms) ease; display: flex; flex-direction: column; transform-style: preserve-3d; will-change: transform, opacity; }
 .pg-cell:hover { background-color: var(--ql-surface-3, #e5e3dc); }
 .pg-thumb { flex: 1; min-height: 0; border-radius: var(--ql-r-2, 12px); overflow: hidden; box-shadow: var(--ql-ring, 0 0 0 1px rgba(17,17,16,.09), 0 8px 24px -8px rgba(17,17,16,.12)); }

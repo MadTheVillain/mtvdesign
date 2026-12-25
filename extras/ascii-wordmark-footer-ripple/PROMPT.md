@@ -24,6 +24,7 @@ The last section of a landing page or docs site that wants one memorable, calm m
 | autoplay, autoplayThemeEvery | true, 7000 | demo: invisible pointer glides over the wordmark and the theme flips; stops for good on the first hover, tap or click. Set `autoplay={false}` in an app |
 | maxWidth | 1280 | |
 | backdrop | false | paints `--ql-bg` around the footer |
+| onAutoplayStop | none | Called when the demo autoplay stops |
 
 ## Motion, exact values
 - Canvas: width of the footer, height 32% of width. Cell width max(5, W/210), cell height 1.5x. A cell is kept when glyph coverage is at least 4%.
