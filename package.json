@@ -1,9 +1,9 @@
 {
-  "name": "quantlab-ui",
+  "name": "mtvdesign",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "quantlab ui: one place for every UI piece we build. One file each, tokens, a prompt for every piece.",
+  "description": "mtvdesign: one place for every UI piece we build. One file each, tokens, a prompt for every piece.",
   "license": "MIT",
   "scripts": {
     "gallery": "vite gallery --host",

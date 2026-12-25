@@ -1,4 +1,4 @@
-// The release check for quantlab-ui. Run: npm run check   (add --no-previews while a piece is still being drawn)
+// The release check for mtvdesign. Run: npm run check   (add --no-previews while a piece is still being drawn)
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
 import { join, extname, relative } from "node:path";
 import { ROOT, pieceDirs, readJson, componentFile, CATEGORIES, META_FIELDS, CUE_HEADER } from "./lib.mjs";

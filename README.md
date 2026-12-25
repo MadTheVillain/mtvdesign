@@ -1,6 +1,6 @@
-# quantlab ui
+# mtvdesign
 
-One place for every UI piece we build, so every quantlab site stays on brand and a person or an AI agent can grab a piece fast.
+One place for every UI piece we build, so every site stays on brand and a person or an AI agent can grab a piece fast.
 
 - **One file each.** Copy a `.tsx` file into your React 18/19 app. No design system to install.
 - **Our tokens.** Colors, radii, type and motion come from `tokens/tokens.css`. Light and dark.

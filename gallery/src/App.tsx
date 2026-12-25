@@ -109,7 +109,7 @@ export function App() {
   return (
     <div className="g-page">
       <header className="g-top">
-        <div className="g-brand"><span className="g-word">quantlab</span><span className="g-sub">ui · {pieces.length} pieces</span></div>
+        <div className="g-brand"><span className="g-word">mtvdesign</span><span className="g-sub">{pieces.length} pieces</span></div>
         <div className="g-controls">
           <input className="g-search" type="search" placeholder="Search pieces" aria-label="Search pieces" value={q} onChange={(e) => setQ(e.target.value)} />
           <button className="g-btn" aria-pressed={theme === "dark"} onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>{theme === "dark" ? "Dark" : "Light"}</button>
