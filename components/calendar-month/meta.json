@@ -1,0 +1,11 @@
+{
+  "name": "Calendar Month",
+  "slug": "calendar-month",
+  "summary": "A month grid with a result on each day, a today ring, week totals and arrow key moves.",
+  "category": "Charts",
+  "tags": ["calendar", "month", "results", "grid"],
+  "origin": "quantlab",
+  "from": "Journal calendar",
+  "deps": [],
+  "added": "2026-12-25"
+}

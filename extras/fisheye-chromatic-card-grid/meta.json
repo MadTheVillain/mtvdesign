@@ -1,0 +1,1 @@
+{"name":"Fisheye Chromatic Card Grid","slug":"fisheye-chromatic-card-grid","summary":"An infinite draggable grid of cards bent like a fisheye lens with color fringing at the edges.","category":"Motion","tags":["three","webgl","grid","gallery","shader"],"origin":"cue","from":"fisheye-chromatic-card-grid","deps":["three"],"added":"2026-12-25"}

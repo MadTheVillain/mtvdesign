@@ -1,0 +1,1 @@
+{"name":"CohortRetention","slug":"cohort-retention-chart","summary":"A weekly cohort retention chart: a curve above a triangle heatmap of how many members are still journaling, shaded with ink opacity.","category":"Charts","tags":["chart","heatmap","retention","cohort","journal"],"origin":"cue","from":"cohort-retention-chart","deps":[],"added":"2026-12-25"}

@@ -1,0 +1,17 @@
+{
+  "name": "Split Panel Synced FAQ",
+  "slug": "split-panel-image-synced-faq-features",
+  "summary": "An accordion beside a soft blurred picture that cross-fades to match the open question.",
+  "category": "Landing",
+  "tags": [
+    "faq",
+    "accordion",
+    "split",
+    "tabs",
+    "features"
+  ],
+  "origin": "cue",
+  "from": "split-panel-image-synced-faq-features",
+  "deps": [],
+  "added": "2026-12-25"
+}

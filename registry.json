@@ -1,0 +1,1863 @@
+{
+  "count": 88,
+  "categories": [
+    "Backgrounds",
+    "Cards",
+    "Charts",
+    "Navigation",
+    "Forms",
+    "Lists",
+    "Feedback",
+    "AI",
+    "Landing",
+    "Motion"
+  ],
+  "pieces": [
+    {
+      "name": "AgentBranchTree",
+      "slug": "agent-branch-tree",
+      "summary": "A branch tree for a trading plan: a goal fans out into setup branches with risk budgets, one asks you before entry, and everything merges into a review.",
+      "category": "Lists",
+      "tags": [
+        "tree",
+        "branches",
+        "plan",
+        "workflow",
+        "risk",
+        "popover"
+      ],
+      "origin": "cue",
+      "from": "agentfleet-branch-tree",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/agent-branch-tree",
+      "file": "components/agent-branch-tree/AgentBranchTree.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "AI Edit Review",
+      "slug": "ai-edit-review",
+      "summary": "Review AI suggested edits to a journal note one by one, accept or reject each, with undo and a final text that always matches.",
+      "category": "AI",
+      "tags": [
+        "review",
+        "diff",
+        "undo",
+        "journal",
+        "keyboard"
+      ],
+      "origin": "cue",
+      "from": "ai-email-edit-review",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/ai-edit-review",
+      "file": "components/ai-edit-review/AIEditReview.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "NotificationCenter",
+      "slug": "bell-notification-panel",
+      "summary": "A bell with a count and a panel of trade alerts, rule warnings and review reminders you can answer and mark done.",
+      "category": "Feedback",
+      "tags": [
+        "notifications",
+        "bell",
+        "panel",
+        "tabs",
+        "alerts"
+      ],
+      "origin": "cue",
+      "from": "bell-notification-panel",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/bell-notification-panel",
+      "file": "components/bell-notification-panel/NotificationCenter.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "BentoGrid",
+      "slug": "bento-grid",
+      "summary": "A bento grid of journal tiles: net result in R with a drawn chart, a journaling streak, rules followed and a lesson, revealed on scroll.",
+      "category": "Cards",
+      "tags": [
+        "bento",
+        "stats",
+        "streak",
+        "chart",
+        "reveal"
+      ],
+      "origin": "cue",
+      "from": "stacker-style-bento-grid",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/bento-grid",
+      "file": "components/bento-grid/BentoGrid.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Calendar Month",
+      "slug": "calendar-month",
+      "summary": "A month grid with a result on each day, a today ring, week totals and arrow key moves.",
+      "category": "Charts",
+      "tags": [
+        "calendar",
+        "month",
+        "results",
+        "grid"
+      ],
+      "origin": "quantlab",
+      "from": "Journal calendar",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/calendar-month",
+      "file": "components/calendar-month/CalendarMonth.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Calendar Expansion",
+      "slug": "cell-to-card-calendar-expansion",
+      "summary": "A trading calendar where a day cell grows into a card with that day's result in R, and days with no trades say so.",
+      "category": "Cards",
+      "tags": [
+        "calendar",
+        "flip",
+        "trading",
+        "R multiple",
+        "dialog"
+      ],
+      "origin": "cue",
+      "from": "cell-to-card-calendar-expansion",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/cell-to-card-calendar-expansion",
+      "file": "components/cell-to-card-calendar-expansion/CalendarExpansion.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "CohortRetention",
+      "slug": "cohort-retention-chart",
+      "summary": "A weekly cohort retention chart: a curve above a triangle heatmap of how many members are still journaling, shaded with ink opacity.",
+      "category": "Charts",
+      "tags": [
+        "chart",
+        "heatmap",
+        "retention",
+        "cohort",
+        "journal"
+      ],
+      "origin": "cue",
+      "from": "cohort-retention-chart",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/cohort-retention-chart",
+      "file": "components/cohort-retention-chart/CohortRetention.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "DotCascade",
+      "slug": "dot-matrix-cascade-typography",
+      "summary": "A word drawn as rows of round dashes on a canvas, with a wave that pulls them into dots and back.",
+      "category": "Motion",
+      "tags": [
+        "canvas",
+        "typography",
+        "dots",
+        "wave",
+        "shimmer"
+      ],
+      "origin": "cue",
+      "from": "dot-matrix-cascade-typography",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/dot-matrix-cascade-typography",
+      "file": "components/dot-matrix-cascade-typography/DotCascade.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "DualCopyButton",
+      "slug": "dual-copy-button",
+      "summary": "A copy button with a small menu to copy a note as text only or as text plus images.",
+      "category": "Forms",
+      "tags": [
+        "copy",
+        "clipboard",
+        "menu",
+        "button"
+      ],
+      "origin": "cue",
+      "from": "copyplus-dual-copy-button",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/dual-copy-button",
+      "file": "components/dual-copy-button/DualCopyButton.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "DynamicNotch",
+      "slug": "dynamic-notch-activity-indicator",
+      "summary": "A black notch that resizes and swaps its text to show what is running: import, session timer, sync.",
+      "category": "Feedback",
+      "tags": [
+        "notch",
+        "status",
+        "activity",
+        "motion"
+      ],
+      "origin": "cue",
+      "from": "dynamic-notch-activity-indicator",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/dynamic-notch-activity-indicator",
+      "file": "components/dynamic-notch-activity-indicator/DynamicNotch.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Empty State",
+      "slug": "empty-state",
+      "summary": "A calm empty state with a big tight heading, one sentence, a ghost skeleton of rows and an optional pill action, plus a separate could not load state.",
+      "category": "Feedback",
+      "tags": [
+        "empty",
+        "error",
+        "retry",
+        "skeleton"
+      ],
+      "origin": "quantlab",
+      "from": "Journal pages with no data yet",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/empty-state",
+      "file": "components/empty-state/EmptyState.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Equity Line",
+      "slug": "equity-line",
+      "summary": "A pure SVG equity curve with a soft wash, a baseline and a keyboard crosshair tooltip.",
+      "category": "Charts",
+      "tags": [
+        "chart",
+        "line",
+        "equity",
+        "tooltip"
+      ],
+      "origin": "quantlab",
+      "from": "Stats page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/equity-line",
+      "file": "components/equity-line/EquityLine.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "BookSearchPalette",
+      "slug": "expandable-book-search-palette",
+      "summary": "A lesson and library search bar that expands into a filterable panel of results with generated cover art.",
+      "category": "Forms",
+      "tags": [
+        "search",
+        "combobox",
+        "palette",
+        "library",
+        "filter"
+      ],
+      "origin": "cue",
+      "from": "expandable-book-search-palette",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/expandable-book-search-palette",
+      "file": "components/expandable-book-search-palette/BookSearchPalette.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "PillNav",
+      "slug": "expanding-pill-navbar-system",
+      "summary": "A compact capsule navbar that widens and grows into a menu panel with links, a weekly streak and account items.",
+      "category": "Navigation",
+      "tags": [
+        "navbar",
+        "menu",
+        "pill",
+        "clock"
+      ],
+      "origin": "cue",
+      "from": "expanding-pill-navbar-system",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/expanding-pill-navbar-system",
+      "file": "components/expanding-pill-navbar-system/PillNav.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "FAQCard",
+      "slug": "faq-card-with-contact",
+      "summary": "An FAQ card with numbered accordion rows and a contact form that calls your onSubmit and shows sent and error states.",
+      "category": "Forms",
+      "tags": [
+        "faq",
+        "accordion",
+        "contact",
+        "form"
+      ],
+      "origin": "cue",
+      "from": "faq-card-with-contact",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/faq-card-with-contact",
+      "file": "components/faq-card-with-contact/FAQCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "FeatureGrid",
+      "slug": "feature-grid-showcase",
+      "summary": "A three card feature grid with a split line headline reveal, staggered fade up and a live mockup in each card.",
+      "category": "Landing",
+      "tags": [
+        "feature grid",
+        "landing",
+        "cards",
+        "reveal",
+        "progress"
+      ],
+      "origin": "cue",
+      "from": "motionflow-feature-grid-showcase",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/feature-grid-showcase",
+      "file": "components/feature-grid-showcase/FeatureGrid.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Flex Accordion Cards",
+      "slug": "flex-accordion-cards",
+      "summary": "A row of cards where the open one grows with flex-grow and reveals its lesson, while the others fold into labeled strips.",
+      "category": "Cards",
+      "tags": [
+        "accordion",
+        "flex-grow",
+        "reveal",
+        "lessons",
+        "keyboard"
+      ],
+      "origin": "cue",
+      "from": "flex-grow-benefits-reveal, collapsing-cards-accordion",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/flex-accordion-cards",
+      "file": "components/flex-accordion-cards/FlexAccordionCards.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Kept Broke Row",
+      "slug": "kept-broke-row",
+      "summary": "A compact rule row with two pill choices, Kept and Broke it, that can also be left undecided.",
+      "category": "Lists",
+      "tags": [
+        "radio",
+        "pill",
+        "rule",
+        "review"
+      ],
+      "origin": "quantlab",
+      "from": "The Today page, your plan card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/kept-broke-row",
+      "file": "components/kept-broke-row/KeptBrokeRow.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "LayerMenu",
+      "slug": "layer-context-menu-preview",
+      "summary": "A right-click menu for a chart layer or journal block, with a live preview card that shows what each action does.",
+      "category": "Cards",
+      "tags": [
+        "menu",
+        "context-menu",
+        "canvas",
+        "preview",
+        "review-board"
+      ],
+      "origin": "cue",
+      "from": "layer-context-menu-preview",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/layer-context-menu-preview",
+      "file": "components/layer-context-menu-preview/LayerMenu.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Leaderboard Stage",
+      "slug": "leaderboard-stage",
+      "summary": "A leaderboard with a top-three podium, big rank numbers, initials marks and ranked rows that show R and streak days.",
+      "category": "Lists",
+      "tags": [
+        "leaderboard",
+        "podium",
+        "rank",
+        "streak"
+      ],
+      "origin": "quantlab",
+      "from": "The community leaderboard page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/leaderboard-stage",
+      "file": "components/leaderboard-stage/LeaderboardStage.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "LineReveal",
+      "slug": "line-by-line-scroll-reveal",
+      "summary": "A paragraph that splits into its real lines and rises line by line as it scrolls into view.",
+      "category": "Motion",
+      "tags": [
+        "scroll",
+        "text",
+        "reveal",
+        "typography",
+        "lines"
+      ],
+      "origin": "cue",
+      "from": "line-by-line-scroll-reveal",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/line-by-line-scroll-reveal",
+      "file": "components/line-by-line-scroll-reveal/LineReveal.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "MagneticTabs",
+      "slug": "magnetic-pill-tab-bar",
+      "summary": "A tab bar where a soft pill springs to the hovered item, stretches on the way, leans toward the pointer and plays a quiet thock.",
+      "category": "Navigation",
+      "tags": [
+        "tabs",
+        "spring",
+        "pill",
+        "hover",
+        "sound"
+      ],
+      "origin": "cue",
+      "from": "magnetic-pill-tab-bar",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/magnetic-pill-tab-bar",
+      "file": "components/magnetic-pill-tab-bar/MagneticTabs.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Notice With Retry",
+      "slug": "notice-retry",
+      "summary": "A notice banner for a failed read with a Retry button that shows busy and ignores a second tap, plus a dismiss button.",
+      "category": "Feedback",
+      "tags": [
+        "notice",
+        "retry",
+        "error",
+        "banner"
+      ],
+      "origin": "quantlab",
+      "from": "Pages that read data, such as the day loop and the calendar",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/notice-retry",
+      "file": "components/notice-retry/NoticeWithRetry.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "NotificationStack",
+      "slug": "notification-pile-drop",
+      "summary": "Notifications as one folded pile that spreads into a full list, card by card.",
+      "category": "Feedback",
+      "tags": [
+        "notifications",
+        "stack",
+        "list",
+        "motion"
+      ],
+      "origin": "cue",
+      "from": "notification-pile-drop",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/notification-pile-drop",
+      "file": "components/notification-pile-drop/NotificationStack.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Phone Nav",
+      "slug": "phone-nav",
+      "summary": "A floating pill bottom bar for phones with four tabs and a raised center plus button.",
+      "category": "Navigation",
+      "tags": [
+        "mobile",
+        "tab bar",
+        "floating",
+        "plus"
+      ],
+      "origin": "quantlab",
+      "from": "The phone layout of the app shell",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/phone-nav",
+      "file": "components/phone-nav/PhoneNav.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Pill Buttons",
+      "slug": "pill-buttons",
+      "summary": "The quantlab button set: flat ink primary, quiet outline, text and icon buttons, with disabled and busy states.",
+      "category": "Forms",
+      "tags": [
+        "button",
+        "pill",
+        "busy",
+        "icon"
+      ],
+      "origin": "quantlab",
+      "from": "Every page and dialog of the journal",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/pill-buttons",
+      "file": "components/pill-buttons/PillButtons.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Plan Field",
+      "slug": "plan-field",
+      "summary": "A canvas of faint dots with a slow price line drawn in dots, for the background behind a card.",
+      "category": "Backgrounds",
+      "tags": [
+        "canvas",
+        "dots",
+        "price line",
+        "background"
+      ],
+      "origin": "quantlab",
+      "from": "The plan page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/plan-field",
+      "file": "components/plan-field/PlanField.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Plan Steps",
+      "slug": "plan-steps",
+      "summary": "A plan as numbered steps you tick, each opening to its words, plus a second group of rules checked for you.",
+      "category": "Lists",
+      "tags": [
+        "steps",
+        "disclosure",
+        "plan",
+        "checklist"
+      ],
+      "origin": "quantlab",
+      "from": "The plan review page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/plan-steps",
+      "file": "components/plan-steps/PlanSteps.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "ScrollSpyArticle",
+      "slug": "scrollspy-line-navigation",
+      "summary": "A short lesson with a column of tiny lines that grow as each section scrolls into view.",
+      "category": "Navigation",
+      "tags": [
+        "scrollspy",
+        "article",
+        "lesson",
+        "toc"
+      ],
+      "origin": "cue",
+      "from": "scrollspy-line-navigation",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/scrollspy-line-navigation",
+      "file": "components/scrollspy-line-navigation/ScrollSpyArticle.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Search Field",
+      "slug": "search-field",
+      "summary": "A pill search field with a search icon, clear button and key hints: slash to focus, Esc to clear.",
+      "category": "Forms",
+      "tags": [
+        "search",
+        "input",
+        "keyboard",
+        "kbd"
+      ],
+      "origin": "quantlab",
+      "from": "The sidebar and list pages",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/search-field",
+      "file": "components/search-field/SearchField.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Segmented Switch",
+      "slug": "segmented-switch",
+      "summary": "A pill segmented control with a sliding thumb, optional small counts and arrow key radio behavior.",
+      "category": "Forms",
+      "tags": [
+        "segmented",
+        "tabs",
+        "radio",
+        "filter"
+      ],
+      "origin": "quantlab",
+      "from": "Filters and range pickers on stats and trades pages",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/segmented-switch",
+      "file": "components/segmented-switch/SegmentedSwitch.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "StarSlider",
+      "slug": "shade-star-rating",
+      "summary": "A five star rating bar you tap or drag, whose fill deepens in shades of ink.",
+      "category": "Forms",
+      "tags": [
+        "rating",
+        "stars",
+        "slider",
+        "drag",
+        "review"
+      ],
+      "origin": "cue",
+      "from": "blue-shade-star-rating",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/shade-star-rating",
+      "file": "components/shade-star-rating/StarSlider.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sheen Card",
+      "slug": "sheen-card",
+      "summary": "The big rounded card with a hairline ring, soft shadow, dark mode top sheen and an optional lift on hover.",
+      "category": "Cards",
+      "tags": [
+        "card",
+        "panel",
+        "sheen",
+        "ring"
+      ],
+      "origin": "quantlab",
+      "from": "Panels and cards across the journal",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/sheen-card",
+      "file": "components/sheen-card/SheenCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sidebar Item",
+      "slug": "sidebar-item",
+      "summary": "A sidebar card with a text wordmark and nav rows that have an icon, label, active state, badge and an icon-only collapsed mode.",
+      "category": "Navigation",
+      "tags": [
+        "sidebar",
+        "nav",
+        "collapsed",
+        "badge"
+      ],
+      "origin": "quantlab",
+      "from": "The desktop sidebar of the app shell",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/sidebar-item",
+      "file": "components/sidebar-item/SidebarItem.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sparkline Tile",
+      "slug": "sparkline-tile",
+      "summary": "A small stat tile with a big value, a change chip and a tiny line with a last point dot.",
+      "category": "Charts",
+      "tags": [
+        "tile",
+        "sparkline",
+        "stat",
+        "delta"
+      ],
+      "origin": "quantlab",
+      "from": "Stats page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/sparkline-tile",
+      "file": "components/sparkline-tile/SparklineTile.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Stat Hero",
+      "slug": "stat-hero",
+      "summary": "A big count-up number with a label, one sentence and a row of small stats.",
+      "category": "Cards",
+      "tags": [
+        "stats",
+        "number",
+        "count-up",
+        "hero"
+      ],
+      "origin": "quantlab",
+      "from": "Stats page",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/stat-hero",
+      "file": "components/stat-hero/StatHero.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "TeamProgress",
+      "slug": "team-progress-graph",
+      "summary": "A weekly plan progress graph: one line per track against a plan line, with a checklist list whose counts and percent always agree.",
+      "category": "Charts",
+      "tags": [
+        "chart",
+        "progress",
+        "weekly-plan",
+        "checklist"
+      ],
+      "origin": "cue",
+      "from": "team-sprint-progress-graph",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/team-progress-graph",
+      "file": "components/team-progress-graph/TeamProgress.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Theme Switch",
+      "slug": "theme-switch",
+      "summary": "A pill toggle for light, dark and system theme with sun, moon and screen icons and a sliding thumb.",
+      "category": "Forms",
+      "tags": [
+        "theme",
+        "dark mode",
+        "toggle",
+        "segmented"
+      ],
+      "origin": "quantlab",
+      "from": "Appearance settings and the sidebar",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/theme-switch",
+      "file": "components/theme-switch/ThemeSwitch.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "ThinkingBot",
+      "slug": "thinking-bot",
+      "summary": "An AI thinking indicator: three dots and a rolling label, with a tiny bot that pops out to act each step.",
+      "category": "AI",
+      "tags": [
+        "loading",
+        "ai",
+        "indicator",
+        "animation"
+      ],
+      "origin": "cue",
+      "from": "thinking-bot",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/thinking-bot",
+      "file": "components/thinking-bot/ThinkingBot.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "ProfileMenu",
+      "slug": "upward-profile-menu",
+      "summary": "An account card that melts open upward into a menu with a Light, Dark and System switch.",
+      "category": "Navigation",
+      "tags": [
+        "menu",
+        "profile",
+        "theme",
+        "liquid"
+      ],
+      "origin": "cue",
+      "from": "upward-profile-menu",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/upward-profile-menu",
+      "file": "components/upward-profile-menu/ProfileMenu.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "DayPlanner",
+      "slug": "voice-wired-day-planner-card",
+      "summary": "A trading day plan card with filter pills, a status timeline, a visual voice note pill and a day picker.",
+      "category": "Cards",
+      "tags": [
+        "planner",
+        "timeline",
+        "voice",
+        "calendar",
+        "trading-day"
+      ],
+      "origin": "cue",
+      "from": "voice-wired-day-planner-card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/voice-wired-day-planner-card",
+      "file": "components/voice-wired-day-planner-card/DayPlanner.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "ZoomOnboarding",
+      "slug": "zoom-onboarding-flow",
+      "summary": "A three step setup where a drawing of your journal zooms to the part each answer changes.",
+      "category": "Forms",
+      "tags": [
+        "onboarding",
+        "stepper",
+        "camera",
+        "setup"
+      ],
+      "origin": "cue",
+      "from": "setupzoom-onboarding-flow",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "components",
+      "path": "components/zoom-onboarding-flow",
+      "file": "components/zoom-onboarding-flow/ZoomOnboarding.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "3D Book Carousel",
+      "slug": "3d-book-carousel-reading-mode",
+      "summary": "A shelf of 3D books that open from the spine, with a reading mode for the centered one.",
+      "category": "Cards",
+      "tags": [
+        "3d",
+        "carousel",
+        "books",
+        "reading",
+        "drag"
+      ],
+      "origin": "cue",
+      "from": "3d-book-carousel-reading-mode",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/3d-book-carousel-reading-mode",
+      "file": "extras/3d-book-carousel-reading-mode/BookCarousel3D.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Envelope Stamp Collector",
+      "slug": "3d-envelope-stamp-collector",
+      "summary": "Two stacked 3D envelopes whose stamp cards fly out, swap places and fly back in.",
+      "category": "Cards",
+      "tags": [
+        "3d",
+        "envelope",
+        "cards",
+        "hover",
+        "toggle"
+      ],
+      "origin": "cue",
+      "from": "3d-envelope-stamp-collector",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/3d-envelope-stamp-collector",
+      "file": "extras/3d-envelope-stamp-collector/EnvelopeStamps.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Add Product Wizard Modal",
+      "slug": "add-product-wizard-modal",
+      "summary": "A four step modal wizard for adding a product, with draft saving, image upload and a publish confirmation.",
+      "category": "Forms",
+      "tags": [
+        "modal",
+        "wizard",
+        "stepper",
+        "form",
+        "upload"
+      ],
+      "origin": "cue",
+      "from": "add-product-wizard-modal",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/add-product-wizard-modal",
+      "file": "extras/add-product-wizard-modal/AddProductModal.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Arc Fan Card Stack",
+      "slug": "arc-fan-card-stack",
+      "summary": "A stack of art cards that fans out into a gentle arc on hover, and raises one card with its number on click.",
+      "category": "Cards",
+      "tags": [
+        "cards",
+        "fan",
+        "stack",
+        "hover",
+        "arc"
+      ],
+      "origin": "cue",
+      "from": "arc-fan-card-stack",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/arc-fan-card-stack",
+      "file": "extras/arc-fan-card-stack/ArcFan.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Ascii Wordmark Footer",
+      "slug": "ascii-wordmark-footer-ripple",
+      "summary": "A site footer with a giant wordmark drawn from ASCII characters that scramble on hover and ripple when the theme flips.",
+      "category": "Landing",
+      "tags": [
+        "footer",
+        "ascii",
+        "canvas",
+        "theme",
+        "hover"
+      ],
+      "origin": "cue",
+      "from": "ascii-wordmark-footer-ripple",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/ascii-wordmark-footer-ripple",
+      "file": "extras/ascii-wordmark-footer-ripple/AsciiFooter.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "CD Peek Music Card",
+      "slug": "cd-peek-music-card",
+      "summary": "A music card with a spinning disc peeking from its top edge that opens, swipes between songs and shows synced lyrics.",
+      "category": "Cards",
+      "tags": [
+        "music",
+        "player",
+        "disc",
+        "lyrics",
+        "swipe"
+      ],
+      "origin": "cue",
+      "from": "cd-peek-music-card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/cd-peek-music-card",
+      "file": "extras/cd-peek-music-card/CdPlayer.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Arc Carousel",
+      "slug": "chained-spring-arc-carousel",
+      "summary": "A fanned wheel of cards on an arch that trail each other on chained springs.",
+      "category": "Cards",
+      "tags": [
+        "carousel",
+        "spring",
+        "physics",
+        "drag",
+        "wheel"
+      ],
+      "origin": "cue",
+      "from": "chained-spring-arc-carousel",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/chained-spring-arc-carousel",
+      "file": "extras/chained-spring-arc-carousel/ArcCarousel.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Cloth Card",
+      "slug": "cloth-card",
+      "summary": "A print on woven cloth hanging from two pins that sways, ripples, can be dragged, and drops away on tap.",
+      "category": "Motion",
+      "tags": [
+        "three",
+        "cloth",
+        "physics",
+        "webgl",
+        "card"
+      ],
+      "origin": "cue",
+      "from": "cloth-card",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/cloth-card",
+      "file": "extras/cloth-card/ClothCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Cloud Voice Orb",
+      "slug": "cloud-voice-orb",
+      "summary": "A voice call card with a cloudy WebGL orb that listens, thinks and speaks, and a Talk button that splits into Mute, Pause and End.",
+      "category": "AI",
+      "tags": [
+        "voice",
+        "orb",
+        "webgl",
+        "assistant",
+        "call"
+      ],
+      "origin": "cue",
+      "from": "cloud-voice-orb",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/cloud-voice-orb",
+      "file": "extras/cloud-voice-orb/VoiceOrb.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Coupon Wave",
+      "slug": "coupon-wave",
+      "summary": "An order card with a discount code field that opens into the applied code while a soft ink wave crosses the card.",
+      "category": "Forms",
+      "tags": [
+        "coupon",
+        "checkout",
+        "webgl",
+        "shader",
+        "card"
+      ],
+      "origin": "cue",
+      "from": "coupon-wave",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/coupon-wave",
+      "file": "extras/coupon-wave/CouponWave.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Diagonal Field Journal Scroll",
+      "slug": "diagonal-field-journal-scroll",
+      "summary": "A pinned scroll story that drifts diagonally across three postage stamps while a dotted trail inks itself between them.",
+      "category": "Landing",
+      "tags": [
+        "scroll",
+        "story",
+        "stamps",
+        "trail",
+        "parallax"
+      ],
+      "origin": "cue",
+      "from": "diagonal-field-journal-scroll",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/diagonal-field-journal-scroll",
+      "file": "extras/diagonal-field-journal-scroll/FieldJournal.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Dot Matrix Charm Reveal",
+      "slug": "dot-matrix-charm-reveal",
+      "summary": "A 3D metal charm on a physics chain that is drawn as glowing digits, then turns real.",
+      "category": "Landing",
+      "tags": [
+        "three",
+        "hero",
+        "3d",
+        "physics",
+        "reveal"
+      ],
+      "origin": "cue",
+      "from": "dot-matrix-charm-reveal",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "themes": [
+        "dark"
+      ],
+      "group": "extras",
+      "path": "extras/dot-matrix-charm-reveal",
+      "file": "extras/dot-matrix-charm-reveal/DotMatrixReveal.tsx",
+      "hasPreview": false
+    },
+    {
+      "name": "Drip Share",
+      "slug": "drip-share",
+      "summary": "A picture that melts into a row of share buttons when you hold it, drawn with a liquid WebGL shader.",
+      "category": "Motion",
+      "tags": [
+        "share",
+        "webgl",
+        "liquid",
+        "gesture",
+        "card"
+      ],
+      "origin": "cue",
+      "from": "drip-share",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/drip-share",
+      "file": "extras/drip-share/DripShare.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Dynamic Notch Poll",
+      "slug": "dynamic-island-feedback-notch",
+      "summary": "A feedback poll that drops out of the header like a notch, in a tall list or a wide pill, and thanks you after one tap.",
+      "category": "Feedback",
+      "tags": [
+        "poll",
+        "notch",
+        "header",
+        "feedback",
+        "hover"
+      ],
+      "origin": "cue",
+      "from": "dynamic-island-feedback-notch",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/dynamic-island-feedback-notch",
+      "file": "extras/dynamic-island-feedback-notch/DynamicNotchPoll.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Expandable Product Grid",
+      "slug": "expandable-product-grid",
+      "summary": "A calm grid of cards where the picked card grows in place and the others line up beside it.",
+      "category": "Cards",
+      "tags": [
+        "grid",
+        "shop",
+        "expand",
+        "filters",
+        "cards"
+      ],
+      "origin": "cue",
+      "from": "expandable-product-grid",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/expandable-product-grid",
+      "file": "extras/expandable-product-grid/ProductGrid.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Expressive Mail Empty States",
+      "slug": "expressive-mail-empty-states",
+      "summary": "A mail screen where one envelope tells every empty state, with a working clear-space flow and compose box.",
+      "category": "Feedback",
+      "tags": [
+        "empty state",
+        "mail",
+        "envelope",
+        "storage",
+        "compose"
+      ],
+      "origin": "cue",
+      "from": "expressive-mail-empty-states",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/expressive-mail-empty-states",
+      "file": "extras/expressive-mail-empty-states/MailEmptyScreen.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Ink Infrastructure Hero",
+      "slug": "ferrum-infrastructure-saas-hero",
+      "summary": "An ink hero with a light sweep and a character-blur headline, with a rounded card that scrolls up over it.",
+      "category": "Landing",
+      "tags": [
+        "hero",
+        "scroll",
+        "landing",
+        "text-reveal",
+        "saas"
+      ],
+      "origin": "cue",
+      "from": "ferrum-infrastructure-saas-hero",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/ferrum-infrastructure-saas-hero",
+      "file": "extras/ferrum-infrastructure-saas-hero/Ferrum.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Fisheye Chromatic Card Grid",
+      "slug": "fisheye-chromatic-card-grid",
+      "summary": "An infinite draggable grid of cards bent like a fisheye lens with color fringing at the edges.",
+      "category": "Motion",
+      "tags": [
+        "three",
+        "webgl",
+        "grid",
+        "gallery",
+        "shader"
+      ],
+      "origin": "cue",
+      "from": "fisheye-chromatic-card-grid",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/fisheye-chromatic-card-grid",
+      "file": "extras/fisheye-chromatic-card-grid/EdgeDistortionGallery.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Glass Butterfly",
+      "slug": "glassbutterfly-interactive-sculpture",
+      "summary": "A 3D glass butterfly that beats its wings, leans toward your pointer, spins when dragged and flutters on tap.",
+      "category": "Motion",
+      "tags": [
+        "three",
+        "3d",
+        "glass",
+        "sculpture",
+        "interactive"
+      ],
+      "origin": "cue",
+      "from": "glassbutterfly-interactive-sculpture",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/glassbutterfly-interactive-sculpture",
+      "file": "extras/glassbutterfly-interactive-sculpture/GlassButterfly.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Glossy Slider Call Button",
+      "slug": "glossy-slider-call-button",
+      "summary": "A glossy ink pill button whose ivory slider grows to fill it on hover while a ringing phone slides in.",
+      "category": "Forms",
+      "tags": [
+        "button",
+        "hover",
+        "pill",
+        "cta",
+        "slider"
+      ],
+      "origin": "cue",
+      "from": "glossy-slider-call-button",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/glossy-slider-call-button",
+      "file": "extras/glossy-slider-call-button/BookCallButton.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Ring Profile Dropdown",
+      "slug": "gradient-ring-profile-dropdown",
+      "summary": "A ring avatar and theme toggle that open a staggered profile menu on hover, tap or keyboard.",
+      "category": "Navigation",
+      "tags": [
+        "dropdown",
+        "profile",
+        "menu",
+        "avatar",
+        "theme toggle"
+      ],
+      "origin": "cue",
+      "from": "gradient-ring-profile-dropdown",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/gradient-ring-profile-dropdown",
+      "file": "extras/gradient-ring-profile-dropdown/ProfileDropdown.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Helix Ribbon",
+      "slug": "helix-ribbon-portfolio-scroll",
+      "summary": "A twisting 3D ribbon of poster cards that flows with scroll and drag around a giant word.",
+      "category": "Landing",
+      "tags": [
+        "three",
+        "3d",
+        "scroll",
+        "ribbon",
+        "portfolio"
+      ],
+      "origin": "cue",
+      "from": "helix-ribbon-portfolio-scroll",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/helix-ribbon-portfolio-scroll",
+      "file": "extras/helix-ribbon-portfolio-scroll/HelixRibbon.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Interactive Card Sphere",
+      "slug": "interactive-card-sphere",
+      "summary": "A draggable sphere of cards with soft blurred edges that settles one big hero card at the front.",
+      "category": "Motion",
+      "tags": [
+        "sphere",
+        "3d",
+        "cards",
+        "drag",
+        "gallery"
+      ],
+      "origin": "cue",
+      "from": "interactive-card-sphere",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/interactive-card-sphere",
+      "file": "extras/interactive-card-sphere/CardSphere.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Retainer Pricing and Reserve Modal",
+      "slug": "lime-retainer-pricing-reserve-modal",
+      "summary": "An editorial pricing block with a monthly plan, a team plan with a seats slider, and a waitlist modal that drifts in.",
+      "category": "Landing",
+      "tags": [
+        "pricing",
+        "modal",
+        "tabs",
+        "slider",
+        "waitlist"
+      ],
+      "origin": "cue",
+      "from": "lime-retainer-pricing-reserve-modal",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/lime-retainer-pricing-reserve-modal",
+      "file": "extras/lime-retainer-pricing-reserve-modal/LimePricing.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Live Huddle Call Card",
+      "slug": "live-huddle-call-card",
+      "summary": "A live group-call card where the Join button splits into mic, camera, share and leave controls.",
+      "category": "Cards",
+      "tags": [
+        "call",
+        "huddle",
+        "avatars",
+        "controls",
+        "card"
+      ],
+      "origin": "cue",
+      "from": "live-huddle-call-card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/live-huddle-call-card",
+      "file": "extras/live-huddle-call-card/HuddleCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Minimal AI Dev Workspace",
+      "slug": "minimal-ai-dev-workspace",
+      "summary": "A quiet five-view workspace shell with a copilot chat that shows a reasoning block, plus repositories, pipelines, history and docs.",
+      "category": "AI",
+      "tags": [
+        "workspace",
+        "chat",
+        "agent",
+        "sidebar",
+        "dashboard"
+      ],
+      "origin": "cue",
+      "from": "minimal-ai-dev-workspace",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/minimal-ai-dev-workspace",
+      "file": "extras/minimal-ai-dev-workspace/DevAgentWorkspace.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Morphing Blob Cards",
+      "slug": "morphing-blob-testimonial-cards",
+      "summary": "Testimonial cards that spring up on hover while a blurred gradient blob rises and keeps morphing.",
+      "category": "Cards",
+      "tags": [
+        "testimonials",
+        "hover",
+        "gradient",
+        "blob",
+        "cards"
+      ],
+      "origin": "cue",
+      "from": "morphing-blob-testimonial-cards",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/morphing-blob-testimonial-cards",
+      "file": "extras/morphing-blob-testimonial-cards/BlobCards.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Morphing Pop Like Heart",
+      "slug": "morphing-pop-like-heart",
+      "summary": "A like button whose heart squeezes into a drop, pops back past full size, and rolls the count beside it.",
+      "category": "Feedback",
+      "tags": [
+        "like",
+        "button",
+        "heart",
+        "micro-interaction",
+        "sound"
+      ],
+      "origin": "cue",
+      "from": "morphing-pop-like-heart",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/morphing-pop-like-heart",
+      "file": "extras/morphing-pop-like-heart/LikeHeart.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Mouse Trail Bounce",
+      "slug": "mouse-trail-image-bounce",
+      "summary": "Move the pointer and generated art tiles pop out under it, bounce on the floor and drop away.",
+      "category": "Motion",
+      "tags": [
+        "pointer",
+        "trail",
+        "bounce",
+        "hero",
+        "tiles"
+      ],
+      "origin": "cue",
+      "from": "mouse-trail-image-bounce",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/mouse-trail-image-bounce",
+      "file": "extras/mouse-trail-image-bounce/ImageBounce.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Cinematic Studio Intro",
+      "slug": "nomad-studio-cinematic-intro",
+      "summary": "A hand-drawn mark, a draggable 3D pocket player and a camera dive into an infinite canvas of work tiles.",
+      "category": "Landing",
+      "tags": [
+        "intro",
+        "three",
+        "3d",
+        "canvas",
+        "portfolio"
+      ],
+      "origin": "cue",
+      "from": "nomad-studio-cinematic-intro",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/nomad-studio-cinematic-intro",
+      "file": "extras/nomad-studio-cinematic-intro/NomadIntro.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Orbit Welcome Pentagon Card",
+      "slug": "orbit-welcome-pentagon-card",
+      "summary": "A square welcome card where five shader-painted orbs fly in, form a turning pentagon, then reveal the title and button.",
+      "category": "Landing",
+      "tags": [
+        "welcome",
+        "onboarding",
+        "webgl",
+        "shader",
+        "intro"
+      ],
+      "origin": "cue",
+      "from": "orbit-welcome-pentagon-card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/orbit-welcome-pentagon-card",
+      "file": "extras/orbit-welcome-pentagon-card/OrbIntroCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sound Wheel",
+      "slug": "painted-orb-sound-picker",
+      "summary": "A sound picker card with a painted shader orb and names on a turning arc.",
+      "category": "Lists",
+      "tags": [
+        "picker",
+        "webgl",
+        "orb",
+        "audio",
+        "wheel"
+      ],
+      "origin": "cue",
+      "from": "painted-orb-sound-picker",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/painted-orb-sound-picker",
+      "file": "extras/painted-orb-sound-picker/SoundWheel.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Paper Fold Showcase",
+      "slug": "paper-fold-showcase",
+      "summary": "A poster that bends toward the pointer, then folds like cloth from a corner and flips to the next chapter.",
+      "category": "Landing",
+      "tags": [
+        "three",
+        "webgl",
+        "poster",
+        "fold",
+        "showcase"
+      ],
+      "origin": "cue",
+      "from": "paper-fold-showcase",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/paper-fold-showcase",
+      "file": "extras/paper-fold-showcase/PaperFold.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Phantom Infinite Gallery",
+      "slug": "phantom-infinite-gallery",
+      "summary": "An infinite draggable grid of art tiles with a soft cursor veil, throw inertia, and a typed caption card that lands in the centre.",
+      "category": "Lists",
+      "tags": [
+        "gallery",
+        "grid",
+        "drag",
+        "infinite",
+        "3d"
+      ],
+      "origin": "cue",
+      "from": "phantom-infinite-gallery",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/phantom-infinite-gallery",
+      "file": "extras/phantom-infinite-gallery/PhantomGallery.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Phone Shaped Magazine Reader",
+      "slug": "phone-shaped-magazine-reader",
+      "summary": "A magazine in one scroll inside a phone-shaped screen, with parallax art and a pull-up to the next article.",
+      "category": "Cards",
+      "tags": [
+        "reader",
+        "editorial",
+        "scroll",
+        "parallax",
+        "article"
+      ],
+      "origin": "cue",
+      "from": "phone-shaped-magazine-reader",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/phone-shaped-magazine-reader",
+      "file": "extras/phone-shaped-magazine-reader/EditorialReader.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Pill Hover Lightbox",
+      "slug": "pill-hover-lightbox",
+      "summary": "A picture card with a glass hover pill that opens into a zoomable full-screen viewer with a menu bar.",
+      "category": "Cards",
+      "tags": [
+        "lightbox",
+        "gallery",
+        "zoom",
+        "hover",
+        "viewer"
+      ],
+      "origin": "cue",
+      "from": "pill-hover-lightbox",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/pill-hover-lightbox",
+      "file": "extras/pill-hover-lightbox/ImageLightbox.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Portal Card",
+      "slug": "portal-card-flythrough",
+      "summary": "A 3D card that is a window into a dusk world, with a fly-through when you click it.",
+      "category": "Cards",
+      "tags": [
+        "three",
+        "3d",
+        "portal",
+        "card",
+        "parallax"
+      ],
+      "origin": "cue",
+      "from": "portal-card-flythrough",
+      "deps": [
+        "three"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/portal-card-flythrough",
+      "file": "extras/portal-card-flythrough/PortalCard.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Shop Menu Header With Cart",
+      "slug": "shopmenu-header-with-cart",
+      "summary": "A shop header with three kinds of hover menus, a cart with quantities and a two step checkout, and a fly-to-cart animation.",
+      "category": "Navigation",
+      "tags": [
+        "header",
+        "menu",
+        "cart",
+        "ecommerce",
+        "checkout"
+      ],
+      "origin": "cue",
+      "from": "shopmenu-header-with-cart",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/shopmenu-header-with-cart",
+      "file": "extras/shopmenu-header-with-cart/ShopMenu.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Site Fill Profile Card",
+      "slug": "sitefill-brand-autofill-card",
+      "summary": "A form card that reads a website address and fills the profile fields one by one, with shimmer, a pixel-sharpening mark and editable results.",
+      "category": "Forms",
+      "tags": [
+        "form",
+        "autofill",
+        "onboarding",
+        "shimmer",
+        "card"
+      ],
+      "origin": "cue",
+      "from": "sitefill-brand-autofill-card",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/sitefill-brand-autofill-card",
+      "file": "extras/sitefill-brand-autofill-card/SiteFill.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sketch To Final Reveal Slider",
+      "slug": "sketch-to-photo-reveal-slider",
+      "summary": "A before and after slider that reveals a filled scene from its line drawing, with a divider that bends as it moves.",
+      "category": "Motion",
+      "tags": [
+        "slider",
+        "compare",
+        "before-after",
+        "drag",
+        "drawing"
+      ],
+      "origin": "cue",
+      "from": "sketch-to-photo-reveal-slider",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/sketch-to-photo-reveal-slider",
+      "file": "extras/sketch-to-photo-reveal-slider/SketchSlider.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Split Panel Synced FAQ",
+      "slug": "split-panel-image-synced-faq-features",
+      "summary": "An accordion beside a soft blurred picture that cross-fades to match the open question.",
+      "category": "Landing",
+      "tags": [
+        "faq",
+        "accordion",
+        "split",
+        "tabs",
+        "features"
+      ],
+      "origin": "cue",
+      "from": "split-panel-image-synced-faq-features",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/split-panel-image-synced-faq-features",
+      "file": "extras/split-panel-image-synced-faq-features/FaqAccordion.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Stacked Deck Scroll",
+      "slug": "stacked-deck-scroll-reveal",
+      "summary": "A pinned deck of cards that stack up on scroll, then fly out one by one to reveal the next.",
+      "category": "Motion",
+      "tags": [
+        "scroll",
+        "gsap",
+        "lenis",
+        "stack",
+        "cards"
+      ],
+      "origin": "cue",
+      "from": "stacked-deck-scroll-reveal",
+      "deps": [
+        "gsap",
+        "lenis"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/stacked-deck-scroll-reveal",
+      "file": "extras/stacked-deck-scroll-reveal/StackScroll.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sticker Collage Peel Footer",
+      "slug": "sticker-collage-peel-footer",
+      "summary": "A page that peels away on scroll to reveal a footer with contact columns, a giant wordmark and wiggling stickers.",
+      "category": "Landing",
+      "tags": [
+        "footer",
+        "scroll",
+        "stickers",
+        "wordmark",
+        "reveal"
+      ],
+      "origin": "cue",
+      "from": "sticker-collage-peel-footer",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/sticker-collage-peel-footer",
+      "file": "extras/sticker-collage-peel-footer/StickerFooter.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Sticky Cascade Services Timeline",
+      "slug": "sticky-cascade-services-timeline",
+      "summary": "A stack of sticky folder-tab cards that cascade as you scroll, followed by a blur-in about text and a timeline whose line fills with scroll.",
+      "category": "Landing",
+      "tags": [
+        "scroll",
+        "sticky",
+        "cards",
+        "timeline",
+        "framer-motion"
+      ],
+      "origin": "cue",
+      "from": "sticky-cascade-services-timeline",
+      "deps": [
+        "framer-motion"
+      ],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/sticky-cascade-services-timeline",
+      "file": "extras/sticky-cascade-services-timeline/ServicesAboutPage.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Hardware Media Player",
+      "slug": "synt-x-hardware-media-player",
+      "summary": "A small hardware-style media player with a screen, speaker grille and three keys, tilting toward the pointer.",
+      "category": "Cards",
+      "tags": [
+        "player",
+        "media",
+        "hardware",
+        "tilt",
+        "controls"
+      ],
+      "origin": "cue",
+      "from": "synt-x-hardware-media-player",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/synt-x-hardware-media-player",
+      "file": "extras/synt-x-hardware-media-player/SyntXPlayer.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Tilt Stack Drop Cards",
+      "slug": "tilt-stack-drop-cards",
+      "summary": "A stack of tilted cards where the front card tumbles off the bottom and rejoins at the back.",
+      "category": "Cards",
+      "tags": [
+        "cards",
+        "stack",
+        "tilt",
+        "deal",
+        "carousel"
+      ],
+      "origin": "cue",
+      "from": "tilt-stack-drop-cards",
+      "deps": [],
+      "added": "2026-12-25",
+      "group": "extras",
+      "path": "extras/tilt-stack-drop-cards",
+      "file": "extras/tilt-stack-drop-cards/TiltDrop.tsx",
+      "hasPreview": true
+    }
+  ]
+}

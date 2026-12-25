@@ -1,0 +1,11 @@
+{
+  "name": "Kept Broke Row",
+  "slug": "kept-broke-row",
+  "summary": "A compact rule row with two pill choices, Kept and Broke it, that can also be left undecided.",
+  "category": "Lists",
+  "tags": ["radio", "pill", "rule", "review"],
+  "origin": "quantlab",
+  "from": "The Today page, your plan card",
+  "deps": [],
+  "added": "2026-12-25"
+}

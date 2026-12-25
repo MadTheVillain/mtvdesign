@@ -1,0 +1,1 @@
+{"name":"FAQCard","slug":"faq-card-with-contact","summary":"An FAQ card with numbered accordion rows and a contact form that calls your onSubmit and shows sent and error states.","category":"Forms","tags":["faq","accordion","contact","form"],"origin":"cue","from":"faq-card-with-contact","deps":[],"added":"2026-12-25"}

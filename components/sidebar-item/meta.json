@@ -1,0 +1,11 @@
+{
+  "name": "Sidebar Item",
+  "slug": "sidebar-item",
+  "summary": "A sidebar card with a text wordmark and nav rows that have an icon, label, active state, badge and an icon-only collapsed mode.",
+  "category": "Navigation",
+  "tags": ["sidebar", "nav", "collapsed", "badge"],
+  "origin": "quantlab",
+  "from": "The desktop sidebar of the app shell",
+  "deps": [],
+  "added": "2026-12-25"
+}

@@ -1,0 +1,1 @@
+{"name":"Calendar Expansion","slug":"cell-to-card-calendar-expansion","summary":"A trading calendar where a day cell grows into a card with that day's result in R, and days with no trades say so.","category":"Cards","tags":["calendar","flip","trading","R multiple","dialog"],"origin":"cue","from":"cell-to-card-calendar-expansion","deps":[],"added":"2026-12-25"}

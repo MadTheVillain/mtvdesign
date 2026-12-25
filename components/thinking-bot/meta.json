@@ -1,0 +1,16 @@
+{
+  "name": "ThinkingBot",
+  "slug": "thinking-bot",
+  "summary": "An AI thinking indicator: three dots and a rolling label, with a tiny bot that pops out to act each step.",
+  "category": "AI",
+  "tags": [
+    "loading",
+    "ai",
+    "indicator",
+    "animation"
+  ],
+  "origin": "cue",
+  "from": "thinking-bot",
+  "deps": [],
+  "added": "2026-12-25"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pill Buttons",
+  "slug": "pill-buttons",
+  "summary": "The quantlab button set: flat ink primary, quiet outline, text and icon buttons, with disabled and busy states.",
+  "category": "Forms",
+  "tags": ["button", "pill", "busy", "icon"],
+  "origin": "quantlab",
+  "from": "Every page and dialog of the journal",
+  "deps": [],
+  "added": "2026-12-25"
+}

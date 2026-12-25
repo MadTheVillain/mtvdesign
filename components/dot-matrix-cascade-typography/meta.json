@@ -1,0 +1,17 @@
+{
+  "name": "DotCascade",
+  "slug": "dot-matrix-cascade-typography",
+  "summary": "A word drawn as rows of round dashes on a canvas, with a wave that pulls them into dots and back.",
+  "category": "Motion",
+  "tags": [
+    "canvas",
+    "typography",
+    "dots",
+    "wave",
+    "shimmer"
+  ],
+  "origin": "cue",
+  "from": "dot-matrix-cascade-typography",
+  "deps": [],
+  "added": "2026-12-25"
+}

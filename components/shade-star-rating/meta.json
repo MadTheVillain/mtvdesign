@@ -1,0 +1,17 @@
+{
+  "name": "StarSlider",
+  "slug": "shade-star-rating",
+  "summary": "A five star rating bar you tap or drag, whose fill deepens in shades of ink.",
+  "category": "Forms",
+  "tags": [
+    "rating",
+    "stars",
+    "slider",
+    "drag",
+    "review"
+  ],
+  "origin": "cue",
+  "from": "blue-shade-star-rating",
+  "deps": [],
+  "added": "2026-12-25"
+}

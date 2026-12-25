@@ -1,0 +1,16 @@
+{
+  "name": "PillNav",
+  "slug": "expanding-pill-navbar-system",
+  "summary": "A compact capsule navbar that widens and grows into a menu panel with links, a weekly streak and account items.",
+  "category": "Navigation",
+  "tags": [
+    "navbar",
+    "menu",
+    "pill",
+    "clock"
+  ],
+  "origin": "cue",
+  "from": "expanding-pill-navbar-system",
+  "deps": [],
+  "added": "2026-12-25"
+}

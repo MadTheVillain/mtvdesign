@@ -1,0 +1,1 @@
+{"name":"Paper Fold Showcase","slug":"paper-fold-showcase","summary":"A poster that bends toward the pointer, then folds like cloth from a corner and flips to the next chapter.","category":"Landing","tags":["three","webgl","poster","fold","showcase"],"origin":"cue","from":"paper-fold-showcase","deps":["three"],"added":"2026-12-25"}

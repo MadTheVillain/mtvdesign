@@ -1,0 +1,11 @@
+{
+  "name": "Leaderboard Stage",
+  "slug": "leaderboard-stage",
+  "summary": "A leaderboard with a top-three podium, big rank numbers, initials marks and ranked rows that show R and streak days.",
+  "category": "Lists",
+  "tags": ["leaderboard", "podium", "rank", "streak"],
+  "origin": "quantlab",
+  "from": "The community leaderboard page",
+  "deps": [],
+  "added": "2026-12-25"
+}

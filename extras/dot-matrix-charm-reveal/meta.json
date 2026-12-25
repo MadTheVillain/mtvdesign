@@ -1,0 +1,1 @@
+{"name":"Dot Matrix Charm Reveal","slug":"dot-matrix-charm-reveal","summary":"A 3D metal charm on a physics chain that is drawn as glowing digits, then turns real.","category":"Landing","tags":["three","hero","3d","physics","reveal"],"origin":"cue","from":"dot-matrix-charm-reveal","deps":["three"],"added":"2026-12-25","themes":["dark"]}

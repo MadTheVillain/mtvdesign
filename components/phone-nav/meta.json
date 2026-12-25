@@ -1,0 +1,11 @@
+{
+  "name": "Phone Nav",
+  "slug": "phone-nav",
+  "summary": "A floating pill bottom bar for phones with four tabs and a raised center plus button.",
+  "category": "Navigation",
+  "tags": ["mobile", "tab bar", "floating", "plus"],
+  "origin": "quantlab",
+  "from": "The phone layout of the app shell",
+  "deps": [],
+  "added": "2026-12-25"
+}

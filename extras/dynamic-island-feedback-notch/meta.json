@@ -1,0 +1,1 @@
+{"name":"Dynamic Notch Poll","slug":"dynamic-island-feedback-notch","summary":"A feedback poll that drops out of the header like a notch, in a tall list or a wide pill, and thanks you after one tap.","category":"Feedback","tags":["poll","notch","header","feedback","hover"],"origin":"cue","from":"dynamic-island-feedback-notch","deps":[],"added":"2026-12-25"}

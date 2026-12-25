@@ -1,0 +1,11 @@
+{
+  "name": "Segmented Switch",
+  "slug": "segmented-switch",
+  "summary": "A pill segmented control with a sliding thumb, optional small counts and arrow key radio behavior.",
+  "category": "Forms",
+  "tags": ["segmented", "tabs", "radio", "filter"],
+  "origin": "quantlab",
+  "from": "Filters and range pickers on stats and trades pages",
+  "deps": [],
+  "added": "2026-12-25"
+}

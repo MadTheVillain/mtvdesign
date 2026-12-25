@@ -1,0 +1,1 @@
+{"name":"TeamProgress","slug":"team-progress-graph","summary":"A weekly plan progress graph: one line per track against a plan line, with a checklist list whose counts and percent always agree.","category":"Charts","tags":["chart","progress","weekly-plan","checklist"],"origin":"cue","from":"team-sprint-progress-graph","deps":[],"added":"2026-12-25"}

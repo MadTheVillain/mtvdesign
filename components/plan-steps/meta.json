@@ -1,0 +1,11 @@
+{
+  "name": "Plan Steps",
+  "slug": "plan-steps",
+  "summary": "A plan as numbered steps you tick, each opening to its words, plus a second group of rules checked for you.",
+  "category": "Lists",
+  "tags": ["steps", "disclosure", "plan", "checklist"],
+  "origin": "quantlab",
+  "from": "The plan review page",
+  "deps": [],
+  "added": "2026-12-25"
+}

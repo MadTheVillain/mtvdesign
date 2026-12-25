@@ -1,0 +1,11 @@
+{
+  "name": "Sheen Card",
+  "slug": "sheen-card",
+  "summary": "The big rounded card with a hairline ring, soft shadow, dark mode top sheen and an optional lift on hover.",
+  "category": "Cards",
+  "tags": ["card", "panel", "sheen", "ring"],
+  "origin": "quantlab",
+  "from": "Panels and cards across the journal",
+  "deps": [],
+  "added": "2026-12-25"
+}

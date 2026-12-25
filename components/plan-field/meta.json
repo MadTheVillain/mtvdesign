@@ -1,0 +1,11 @@
+{
+  "name": "Plan Field",
+  "slug": "plan-field",
+  "summary": "A canvas of faint dots with a slow price line drawn in dots, for the background behind a card.",
+  "category": "Backgrounds",
+  "tags": ["canvas", "dots", "price line", "background"],
+  "origin": "quantlab",
+  "from": "The plan page",
+  "deps": [],
+  "added": "2026-12-25"
+}

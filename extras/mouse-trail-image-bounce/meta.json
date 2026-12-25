@@ -1,0 +1,1 @@
+{"name":"Mouse Trail Bounce","slug":"mouse-trail-image-bounce","summary":"Move the pointer and generated art tiles pop out under it, bounce on the floor and drop away.","category":"Motion","tags":["pointer","trail","bounce","hero","tiles"],"origin":"cue","from":"mouse-trail-image-bounce","deps":[],"added":"2026-12-25"}

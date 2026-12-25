@@ -1,0 +1,16 @@
+{
+  "name": "DualCopyButton",
+  "slug": "dual-copy-button",
+  "summary": "A copy button with a small menu to copy a note as text only or as text plus images.",
+  "category": "Forms",
+  "tags": [
+    "copy",
+    "clipboard",
+    "menu",
+    "button"
+  ],
+  "origin": "cue",
+  "from": "copyplus-dual-copy-button",
+  "deps": [],
+  "added": "2026-12-25"
+}

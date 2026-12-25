@@ -1,0 +1,11 @@
+{
+  "name": "Theme Switch",
+  "slug": "theme-switch",
+  "summary": "A pill toggle for light, dark and system theme with sun, moon and screen icons and a sliding thumb.",
+  "category": "Forms",
+  "tags": ["theme", "dark mode", "toggle", "segmented"],
+  "origin": "quantlab",
+  "from": "Appearance settings and the sidebar",
+  "deps": [],
+  "added": "2026-12-25"
+}

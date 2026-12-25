@@ -1,0 +1,11 @@
+{
+  "name": "Notice With Retry",
+  "slug": "notice-retry",
+  "summary": "A notice banner for a failed read with a Retry button that shows busy and ignores a second tap, plus a dismiss button.",
+  "category": "Feedback",
+  "tags": ["notice", "retry", "error", "banner"],
+  "origin": "quantlab",
+  "from": "Pages that read data, such as the day loop and the calendar",
+  "deps": [],
+  "added": "2026-12-25"
+}

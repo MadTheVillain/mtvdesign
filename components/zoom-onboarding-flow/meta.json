@@ -1,0 +1,1 @@
+{"name":"ZoomOnboarding","slug":"zoom-onboarding-flow","summary":"A three step setup where a drawing of your journal zooms to the part each answer changes.","category":"Forms","tags":["onboarding","stepper","camera","setup"],"origin":"cue","from":"setupzoom-onboarding-flow","deps":[],"added":"2026-12-25"}

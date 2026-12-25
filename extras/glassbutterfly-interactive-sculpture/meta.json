@@ -1,0 +1,1 @@
+{"name":"Glass Butterfly","slug":"glassbutterfly-interactive-sculpture","summary":"A 3D glass butterfly that beats its wings, leans toward your pointer, spins when dragged and flutters on tap.","category":"Motion","tags":["three","3d","glass","sculpture","interactive"],"origin":"cue","from":"glassbutterfly-interactive-sculpture","deps":["three"],"added":"2026-12-25"}

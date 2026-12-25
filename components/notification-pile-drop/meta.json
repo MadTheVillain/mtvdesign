@@ -1,0 +1,16 @@
+{
+  "name": "NotificationStack",
+  "slug": "notification-pile-drop",
+  "summary": "Notifications as one folded pile that spreads into a full list, card by card.",
+  "category": "Feedback",
+  "tags": [
+    "notifications",
+    "stack",
+    "list",
+    "motion"
+  ],
+  "origin": "cue",
+  "from": "notification-pile-drop",
+  "deps": [],
+  "added": "2026-12-25"
+}

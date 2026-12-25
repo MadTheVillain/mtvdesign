@@ -1,0 +1,17 @@
+{
+  "name": "FeatureGrid",
+  "slug": "feature-grid-showcase",
+  "summary": "A three card feature grid with a split line headline reveal, staggered fade up and a live mockup in each card.",
+  "category": "Landing",
+  "tags": [
+    "feature grid",
+    "landing",
+    "cards",
+    "reveal",
+    "progress"
+  ],
+  "origin": "cue",
+  "from": "motionflow-feature-grid-showcase",
+  "deps": [],
+  "added": "2026-12-25"
+}

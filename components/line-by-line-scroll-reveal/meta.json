@@ -1,0 +1,17 @@
+{
+  "name": "LineReveal",
+  "slug": "line-by-line-scroll-reveal",
+  "summary": "A paragraph that splits into its real lines and rises line by line as it scrolls into view.",
+  "category": "Motion",
+  "tags": [
+    "scroll",
+    "text",
+    "reveal",
+    "typography",
+    "lines"
+  ],
+  "origin": "cue",
+  "from": "line-by-line-scroll-reveal",
+  "deps": [],
+  "added": "2026-12-25"
+}

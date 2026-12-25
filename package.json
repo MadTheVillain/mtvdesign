@@ -1,0 +1,34 @@
+{
+  "name": "quantlab-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "quantlab ui: one place for every UI piece we build. One file each, tokens, a prompt for every piece.",
+  "license": "MIT",
+  "scripts": {
+    "gallery": "vite gallery --host",
+    "build": "vite build gallery",
+    "check": "node scripts/check.mjs",
+    "new": "node scripts/new.mjs",
+    "index": "node scripts/index.mjs",
+    "preview": "node scripts/preview.mjs",
+    "tokens": "node scripts/tokens.mjs",
+    "typecheck": "tsc --noEmit -p gallery/tsconfig.json"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

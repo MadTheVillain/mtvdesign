@@ -1,0 +1,1 @@
+{"name":"Stacked Deck Scroll","slug":"stacked-deck-scroll-reveal","summary":"A pinned deck of cards that stack up on scroll, then fly out one by one to reveal the next.","category":"Motion","tags":["scroll","gsap","lenis","stack","cards"],"origin":"cue","from":"stacked-deck-scroll-reveal","deps":["gsap","lenis"],"added":"2026-12-25"}

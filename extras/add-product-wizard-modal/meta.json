@@ -1,0 +1,1 @@
+{"name":"Add Product Wizard Modal","slug":"add-product-wizard-modal","summary":"A four step modal wizard for adding a product, with draft saving, image upload and a publish confirmation.","category":"Forms","tags":["modal","wizard","stepper","form","upload"],"origin":"cue","from":"add-product-wizard-modal","deps":[],"added":"2026-12-25"}

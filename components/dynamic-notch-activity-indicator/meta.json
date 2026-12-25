@@ -1,0 +1,1 @@
+{"name":"DynamicNotch","slug":"dynamic-notch-activity-indicator","summary":"A black notch that resizes and swaps its text to show what is running: import, session timer, sync.","category":"Feedback","tags":["notch","status","activity","motion"],"origin":"cue","from":"dynamic-notch-activity-indicator","deps":[],"added":"2026-12-25"}

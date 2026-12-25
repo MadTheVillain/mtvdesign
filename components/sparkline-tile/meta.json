@@ -1,0 +1,11 @@
+{
+  "name": "Sparkline Tile",
+  "slug": "sparkline-tile",
+  "summary": "A small stat tile with a big value, a change chip and a tiny line with a last point dot.",
+  "category": "Charts",
+  "tags": ["tile", "sparkline", "stat", "delta"],
+  "origin": "quantlab",
+  "from": "Stats page",
+  "deps": [],
+  "added": "2026-12-25"
+}

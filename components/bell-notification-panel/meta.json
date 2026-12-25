@@ -1,0 +1,17 @@
+{
+  "name": "NotificationCenter",
+  "slug": "bell-notification-panel",
+  "summary": "A bell with a count and a panel of trade alerts, rule warnings and review reminders you can answer and mark done.",
+  "category": "Feedback",
+  "tags": [
+    "notifications",
+    "bell",
+    "panel",
+    "tabs",
+    "alerts"
+  ],
+  "origin": "cue",
+  "from": "bell-notification-panel",
+  "deps": [],
+  "added": "2026-12-25"
+}

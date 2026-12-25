@@ -1,0 +1,11 @@
+{
+  "name": "Stat Hero",
+  "slug": "stat-hero",
+  "summary": "A big count-up number with a label, one sentence and a row of small stats.",
+  "category": "Cards",
+  "tags": ["stats", "number", "count-up", "hero"],
+  "origin": "quantlab",
+  "from": "Stats page",
+  "deps": [],
+  "added": "2026-12-25"
+}

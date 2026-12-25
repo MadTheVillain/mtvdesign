@@ -1,0 +1,11 @@
+{
+  "name": "Empty State",
+  "slug": "empty-state",
+  "summary": "A calm empty state with a big tight heading, one sentence, a ghost skeleton of rows and an optional pill action, plus a separate could not load state.",
+  "category": "Feedback",
+  "tags": ["empty", "error", "retry", "skeleton"],
+  "origin": "quantlab",
+  "from": "Journal pages with no data yet",
+  "deps": [],
+  "added": "2026-12-25"
+}

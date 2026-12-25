@@ -1,0 +1,1 @@
+{"name":"Cloth Card","slug":"cloth-card","summary":"A print on woven cloth hanging from two pins that sways, ripples, can be dragged, and drops away on tap.","category":"Motion","tags":["three","cloth","physics","webgl","card"],"origin":"cue","from":"cloth-card","deps":["three"],"added":"2026-12-25"}

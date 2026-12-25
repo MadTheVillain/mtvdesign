@@ -1,0 +1,1 @@
+{"name":"AgentBranchTree","slug":"agent-branch-tree","summary":"A branch tree for a trading plan: a goal fans out into setup branches with risk budgets, one asks you before entry, and everything merges into a review.","category":"Lists","tags":["tree","branches","plan","workflow","risk","popover"],"origin":"cue","from":"agentfleet-branch-tree","deps":[],"added":"2026-12-25"}

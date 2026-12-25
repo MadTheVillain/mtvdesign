@@ -1,0 +1,17 @@
+{
+  "name": "LayerMenu",
+  "slug": "layer-context-menu-preview",
+  "summary": "A right-click menu for a chart layer or journal block, with a live preview card that shows what each action does.",
+  "category": "Cards",
+  "tags": [
+    "menu",
+    "context-menu",
+    "canvas",
+    "preview",
+    "review-board"
+  ],
+  "origin": "cue",
+  "from": "layer-context-menu-preview",
+  "deps": [],
+  "added": "2026-12-25"
+}

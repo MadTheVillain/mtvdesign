@@ -1,0 +1,11 @@
+{
+  "name": "Search Field",
+  "slug": "search-field",
+  "summary": "A pill search field with a search icon, clear button and key hints: slash to focus, Esc to clear.",
+  "category": "Forms",
+  "tags": ["search", "input", "keyboard", "kbd"],
+  "origin": "quantlab",
+  "from": "The sidebar and list pages",
+  "deps": [],
+  "added": "2026-12-25"
+}

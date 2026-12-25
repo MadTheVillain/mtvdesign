@@ -1,0 +1,1 @@
+{"name":"AI Edit Review","slug":"ai-edit-review","summary":"Review AI suggested edits to a journal note one by one, accept or reject each, with undo and a final text that always matches.","category":"AI","tags":["review","diff","undo","journal","keyboard"],"origin":"cue","from":"ai-email-edit-review","deps":[],"added":"2026-12-25"}

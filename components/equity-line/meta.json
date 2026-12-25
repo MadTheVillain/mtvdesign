@@ -1,0 +1,11 @@
+{
+  "name": "Equity Line",
+  "slug": "equity-line",
+  "summary": "A pure SVG equity curve with a soft wash, a baseline and a keyboard crosshair tooltip.",
+  "category": "Charts",
+  "tags": ["chart", "line", "equity", "tooltip"],
+  "origin": "quantlab",
+  "from": "Stats page",
+  "deps": [],
+  "added": "2026-12-25"
+}
