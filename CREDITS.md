@@ -85,3 +85,5 @@ The full Cue notice is at the end of LICENSE. Thank you to Cue.
 ## Our own
 
 Everything else was made by quantlab for our own products.
+
+The idea for `components/voice-sand` came from a public post by [guanmo_ai](https://x.com/guanmo_ai/status/2138866557715689637). The code is ours.

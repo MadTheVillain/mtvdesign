@@ -1,5 +1,5 @@
 {
-  "count": 88,
+  "count": 89,
   "categories": [
     "Backgrounds",
     "Cards",
@@ -826,6 +826,27 @@
       "group": "components",
       "path": "components/upward-profile-menu",
       "file": "components/upward-profile-menu/ProfileMenu.tsx",
+      "hasPreview": true
+    },
+    {
+      "name": "Voice sand",
+      "slug": "voice-sand",
+      "summary": "A voice input box where a pile of dots moves with your voice and the dots fly up to become your words.",
+      "category": "AI",
+      "tags": [
+        "voice",
+        "microphone",
+        "speech",
+        "canvas",
+        "input"
+      ],
+      "origin": "quantlab",
+      "from": "The chat box in the sidebar",
+      "deps": [],
+      "added": "2027-01-01",
+      "group": "components",
+      "path": "components/voice-sand",
+      "file": "components/voice-sand/VoiceSand.tsx",
       "hasPreview": true
     },
     {
