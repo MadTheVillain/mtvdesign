@@ -192,9 +192,10 @@ Other commands: `npm run new -- my-piece "My piece" Cards`, `npm run preview`, `
 <tr>
 <td valign="top" width="33%"><img src="components/ai-edit-review/preview-light.png" width="300" alt="AI Edit Review" /><br /><b><a href="components/ai-edit-review">AI Edit Review</a></b> (Cue)<br /><sub>Review AI suggested edits to a journal note one by one, accept or reject each, with undo and a final text that always matches.</sub></td>
 <td valign="top" width="33%"><img src="components/thinking-bot/preview-light.png" width="300" alt="ThinkingBot" /><br /><b><a href="components/thinking-bot">ThinkingBot</a></b> (Cue)<br /><sub>An AI thinking indicator: three dots and a rolling label, with a tiny bot that pops out to act each step.</sub></td>
-<td valign="top" width="33%"><img src="extras/cloud-voice-orb/preview-light.png" width="300" alt="Cloud Voice Orb" /><br /><b><a href="extras/cloud-voice-orb">Cloud Voice Orb</a></b> (Cue)<br /><sub>A voice call card with a cloudy WebGL orb that listens, thinks and speaks, and a Talk button that splits into Mute, Pause and End.</sub></td>
+<td valign="top" width="33%"><img src="components/voice-sand/preview-light.png" width="300" alt="Voice sand" /><br /><b><a href="components/voice-sand">Voice sand</a></b><br /><sub>A voice input box where a pile of dots moves with your voice and the dots fly up to become your words.</sub></td>
 </tr>
 <tr>
+<td valign="top" width="33%"><img src="extras/cloud-voice-orb/preview-light.png" width="300" alt="Cloud Voice Orb" /><br /><b><a href="extras/cloud-voice-orb">Cloud Voice Orb</a></b> (Cue)<br /><sub>A voice call card with a cloudy WebGL orb that listens, thinks and speaks, and a Talk button that splits into Mute, Pause and End.</sub></td>
 <td valign="top" width="33%"><img src="extras/minimal-ai-dev-workspace/preview-light.png" width="300" alt="Minimal AI Dev Workspace" /><br /><b><a href="extras/minimal-ai-dev-workspace">Minimal AI Dev Workspace</a></b> (Cue)<br /><sub>A quiet five-view workspace shell with a copilot chat that shows a reasoning block, plus repositories, pipelines, history and docs.</sub></td>
 </tr>
 </table>
